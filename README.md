@@ -24,6 +24,7 @@ Or cherry-pick individual skills via the raw GitHub URLs if you want to referenc
 | Skill | Category | Description |
 |-------|----------|-------------|
 | [dogfood](skills/dogfood/) | QA / Testing | Systematic 5-phase web application QA with issue taxonomy, evidence collection, and structured bug reports. Pairs with the Hermes browser toolset. |
+| [hermes-tweet](skills/hermes-tweet/) | Social / Automation | X/Twitter automation workflow for Hermes Agent: search tweets, read replies, look up users, monitor trends, post tweets, send DMs, and gate account actions through Xquik. |
 | [agent-memory-hygiene](skills/agent-memory-hygiene/) | Agent Management | Audit, compress, and restructure your agent's memory entries — redirecting procedural detail to skill references while keeping what matters. |
 | [self-reporting-automation](skills/self-reporting-automation/) | DevOps / Reliability | Cron-based watchdog scripts that produce their own status output, stay silent when healthy, and alert on failure. The `no_agent=true` pattern for hands-off automation. |
 | [selfhosted-research-methodology](skills/selfhosted-research-methodology/) | Research | Systematic approach to finding, evaluating, and recommending self-hosted alternatives to commercial SaaS products. Uses awesome-selfhosted scraping + infrastructure-aware evaluation. |
